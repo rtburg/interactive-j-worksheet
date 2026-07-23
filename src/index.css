@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    font-size: 11px;
+  }
+
+  /* page breaks between sections */
+  .page-break {
+    page-break-after: always;
+  }
+}
+
+/* Ensure input fields look clean on screen */
+input[type="text"] {
+  background: transparent;
+  font-size: 11px;
+}
+
+input[type="text"]:focus {
+  background: #fefce8;
+  outline: none;
+}
